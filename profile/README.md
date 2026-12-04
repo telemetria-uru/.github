@@ -25,12 +25,16 @@ tablero web.
 
 | Repositorio | Contenido |
 |---|---|
-| `sistema-telemetria` | El agente, la ingesta y el tablero |
-| `gacetin` | El periódico que se observa |
-| `sitio-publico` | La página pública |
+| [`sistema-telemetria`](https://github.com/telemetria-uru/sistema-telemetria) | El agente en Rust, el servidor central y el tablero web en React |
+| [`gacetin`](https://github.com/telemetria-uru/gacetin) | Aplicación distribuida observada (pasarela HTTP, cuatro servicios gRPC y PostgreSQL) |
+| [`sitio-publico`](https://github.com/telemetria-uru/sitio-publico) | Página pública en Astro ([telemetria-uru.tech](https://telemetria-uru.tech)) |
 
 ## Autores
 
 [Marcelo Perozo](https://marcelopcx.me) y [Andrés Arrias](https://andresarrias.me). Tutor: Ing. Rafael Andrés Mata Ramos.
 
 Facultad de Ingeniería, Escuela de Ingeniería en Computación. Maracaibo, Venezuela, 2026.
+
+---
+
+<p align="center"><em>Dedicated to Javier Pérez (<a href="https://github.com/kaucrow">@kaucrow</a>)</em></p>
