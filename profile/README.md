@@ -18,8 +18,7 @@ Un servidor central recibe las mediciones, las guarda y avisa si un nodo deja de
 tablero web.
 
 > **Trabajo Especial de Grado**, Universidad Rafael Urdaneta. Esta cuenta la llevan los autores: no es una página
-> oficial de la universidad. Los repositorios están en privado mientras se escribe y se mide. Cuando un número sea un
-> resultado de la tesis, se va a decir que lo es.
+> oficial de la universidad.
 
 ## Repositorios
 
