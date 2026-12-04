@@ -26,7 +26,7 @@ tablero web.
 | Repositorio | Contenido |
 |---|---|
 | `sistema-telemetria` | El agente, la ingesta y el tablero |
-| `gacetin-distribuido` | El servicio de noticias que se observa |
+| `gacetin` | El periódico que se observa |
 | `sitio-publico` | La página pública |
 
 ## Autores
