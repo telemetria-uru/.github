@@ -1,46 +1,36 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="logo-oscuro.svg">
-    <img src="logo.svg" alt="Tres líneas de metro que llegan a una estación" width="160">
+    <img src="logo.svg" alt="Logo del sistema: tres líneas que convergen en una estación" width="150">
   </picture>
 </p>
 
 <h1 align="center">Telemetría URU</h1>
 
 <p align="center">
-  <strong>Cinco líneas. Una estación.</strong><br>
-  Medir varios servidores sin frenarlos.
-</p>
-
-<p align="center">
+  Sistema distribuido para el monitoreo y análisis de métricas de rendimiento en entornos cliente-servidor
+  <br>
   <a href="https://telemetria-uru.tech">telemetria-uru.tech</a>
-  ·
-  Maracaibo, 2026
 </p>
 
-Trabajo especial de grado de Ingeniería en Computación en la Universidad Rafael Urdaneta.
-Un agente ligero observa cada nodo. Un servidor central reúne, guarda y muestra lo que mide.
-Esta cuenta la llevan los autores: no es una página oficial de la universidad.
+Un agente en cada nodo mide el hardware, la red y las peticiones del servicio que corre ahí, sin modificar ese servicio.
+Un servidor central recibe las mediciones, las guarda y avisa si un nodo deja de responder. Todo se ve en vivo en un
+tablero web.
 
-## Qué vive aquí
+> **Trabajo Especial de Grado**, Universidad Rafael Urdaneta. Esta cuenta la llevan los autores: no es una página
+> oficial de la universidad. Los repositorios están en privado mientras se escribe y se mide. Cuando un número sea un
+> resultado de la tesis, se va a decir que lo es.
 
-| Repositorio | Para qué |
+## Repositorios
+
+| Repositorio | Contenido |
 |---|---|
 | `sistema-telemetria` | El agente, la ingesta y el tablero |
 | `gacetin-distribuido` | El servicio de noticias que se observa |
 | `sitio-publico` | La página pública |
 
-Los tres están en privado mientras se escribe y se mide. Cuando un número sea un resultado de la tesis, se va a decir que lo es. Hasta entonces, lo publicado es el diseño.
+## Autores
 
-## Cómo se trabaja aquí
+[Marcelo Perozo](https://marcelopcx.me) y [Andrés Arrias](https://andresarrias.me). Tutor: Ing. Rafael Andrés Mata Ramos.
 
-Cada nodo es una línea y todas llegan a la misma estación. El agente observa el servicio sin modificarlo y sin ponerse en medio del tráfico. Si se corta la conexión, guarda los lotes y los reenvía al volver.
-
-## Quiénes
-
-- [Andrés Eduardo Arrias Villalobos](https://andresarrias.me)
-- [Marcelo Ramón Perozo Cervantes](https://marcelopcx.me)
-
-Tutor: Ing. Rafael Andrés Mata Ramos.
-
-Facultad de Ingeniería, Escuela de Ingeniería en Computación. Maracaibo, Venezuela.
+Facultad de Ingeniería, Escuela de Ingeniería en Computación. Maracaibo, Venezuela, 2026.
